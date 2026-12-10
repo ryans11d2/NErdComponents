@@ -1,3 +1,6 @@
+
+Download and extract NErdComponents.zip, then add it to any godot project folder.
+
 BoostComponent: Update variables on a target object
 CounterComponent: Tracks a number and sends signals based on the value 
 DamageZone: Area that attacks overlapping hurt objects
